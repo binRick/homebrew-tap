@@ -2,8 +2,8 @@
 # rbterm repo. Each release: version + sha256 update + commit + push.
 # Don't hand-edit the version/sha unless the publish flow is broken.
 cask "rbterm" do
-  version "0.4.34"
-  sha256 "346e0801acfd99810a9a21b0251cda9d96f050d8fe81f06d25a462e8b08caa28"
+  version "0.4.35"
+  sha256 "556abdf7340983e8d5f6af0bdcf049ea5c1d4b84a577fae04364f2b55c34e496"
 
   url "https://rbterm.ximg.app/updates/macos-arm64/rbterm-#{version}.zip"
   name "rbterm"
